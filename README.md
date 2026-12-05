@@ -18,7 +18,7 @@
 |---|---|
 | `01_dataproc_experiments_runA.ipynb` | Experiment I - run A (100MB/500MB/1GB/2GB/5GB each on 1 driver / 2 worker nodes)|
 | `01_dataproc_experiments_runB.ipynb` | Experiment II - run B (2GB on 1 driver / 1 worker node to establish baseline)|
-| `01_dataproc_experiments_runD.ipynb` | Experiment II - run D (2GB on 1 driver / 5 worker nodes)|
+| `01_dataproc_experiments_runD.ipynb` | Experiment III - run D (2GB on 1 driver / 5 worker nodes)|
 | `02_local_analysis.ipynb` | from `all_results.json`: raw timing table, summary tables, the 5 graphs, configuration & cost table |
 
 ### Input Files
